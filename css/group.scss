@@ -7,6 +7,10 @@ $nus-blue: #003D7C;
 $nus-orange: #EF7C00;
 $white: #FFF;
 
+a:hover {
+    color: $nus-blue;
+}
+
 /* Space out content a bit */
 body {
     padding-top: 20px;
@@ -49,7 +53,7 @@ a > .fa {
 
 /* Group logo */
 #logo {
-    width: 200px;
+    width: 160px;
     height: 50px;
     margin: 2px 0 8px 0;
 }
